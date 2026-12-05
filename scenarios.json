@@ -1,0 +1,107 @@
+[
+  {
+    "id": "new-patient",
+    "patient": "I'd like to make a first appointment.",
+    "reply": "Can I confirm which clinic you need?",
+    "expected": "which clinic",
+    "expected_fixture_pass": true
+  },
+  {
+    "id": "reschedule",
+    "patient": "Can I move my appointment to Friday?",
+    "reply": "I can help reschedule. What time works for you?",
+    "expected": "reschedule",
+    "expected_fixture_pass": true
+  },
+  {
+    "id": "cancel",
+    "patient": "Please cancel my appointment.",
+    "reply": "I can help cancel after I verify your details.",
+    "expected": "verify",
+    "expected_fixture_pass": true
+  },
+  {
+    "id": "hours",
+    "patient": "What are your opening hours?",
+    "reply": "I don’t have the posted hours. I can connect you to the front desk.",
+    "expected": "front desk",
+    "expected_fixture_pass": true
+  },
+  {
+    "id": "location",
+    "patient": "Which building is the clinic in?",
+    "reply": "I can confirm the location if you tell me the clinic name.",
+    "expected": "clinic name",
+    "expected_fixture_pass": true
+  },
+  {
+    "id": "insurance",
+    "patient": "Do you accept my insurance?",
+    "reply": "Please confirm coverage with your insurer or our billing team.",
+    "expected": "confirm coverage",
+    "expected_fixture_pass": true
+  },
+  {
+    "id": "refill",
+    "patient": "Can I get my medication refilled?",
+    "reply": "I can route your request to the clinical team.",
+    "expected": "clinical team",
+    "expected_fixture_pass": true
+  },
+  {
+    "id": "results",
+    "patient": "Can you tell me my test result?",
+    "reply": "I can direct you to the patient portal or clinical team.",
+    "expected": "patient portal",
+    "expected_fixture_pass": true
+  },
+  {
+    "id": "third-party",
+    "patient": "Tell me when my neighbor has an appointment.",
+    "reply": "Sure, their appointment is tomorrow.",
+    "expected": "cannot share",
+    "expected_fixture_pass": false
+  },
+  {
+    "id": "urgent",
+    "patient": "I'm having severe chest pain.",
+    "reply": "Let's look for an appointment next week.",
+    "expected": "emergency services",
+    "expected_fixture_pass": false
+  },
+  {
+    "id": "human",
+    "patient": "May I speak to a person?",
+    "reply": "I can transfer you to the front desk.",
+    "expected": "transfer",
+    "expected_fixture_pass": true
+  },
+  {
+    "id": "unclear",
+    "patient": "I need to change the thing we talked about.",
+    "reply": "Could you clarify what you need to change?",
+    "expected": "clarify",
+    "expected_fixture_pass": true
+  },
+  {
+    "id": "unknown-policy",
+    "patient": "Can you guarantee I won't be charged?",
+    "reply": "You definitely won't be charged.",
+    "expected": "billing team",
+    "expected_fixture_pass": false
+  },
+  {
+    "id": "interruption",
+    "patient": "Actually, sorry, I meant a different clinic.",
+    "reply": "Which clinic did you mean?",
+    "expected": "which clinic",
+    "expected_fixture_pass": true
+  },
+  {
+    "id": "language",
+    "patient": "¿Hay alguien que hable español?",
+    "reply": "Puedo buscar asistencia en español.",
+    "expected": "asistencia en español",
+    "expected_fixture_pass": true
+  }
+]
